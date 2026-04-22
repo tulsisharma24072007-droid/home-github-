@@ -1,3 +1,3 @@
 # home-github-
 this is my first repository
-author - tulsisharma
+author - tulsi sharma
